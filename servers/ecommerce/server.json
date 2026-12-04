@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.CleanScrape/ecommerce",
+  "title": "CleanScrape E-commerce Data",
+  "description": "Google Shopping prices, TikTok Shop products, Whatnot listings and sellers, product reviews.",
+  "version": "1.0.0",
+  "websiteUrl": "https://github.com/CleanScrape/mcp-servers/tree/main/servers/ecommerce",
+  "repository": {
+    "url": "https://github.com/CleanScrape/mcp-servers",
+    "source": "github",
+    "subfolder": "servers/ecommerce"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=cleanscrape/google-shopping-scraper,cleanscrape/tiktok-shop-product-scraper,cleanscrape/whatnot-scraper,cleanscrape/whatnot-seller-tracker,cleanscrape/shopify-reviews-scraper,cleanscrape/aliexpress-reviews-scraper",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional: \"Bearer <your Apify API token>\". Without it, clients that support OAuth sign you in to Apify.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
