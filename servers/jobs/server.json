@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.CleanScrape/jobs",
+  "title": "CleanScrape Job Data",
+  "description": "Job listings from Google Jobs and company career sites like Workday, Greenhouse and Lever.",
+  "version": "1.0.0",
+  "websiteUrl": "https://github.com/CleanScrape/mcp-servers/tree/main/servers/jobs",
+  "repository": {
+    "url": "https://github.com/CleanScrape/mcp-servers",
+    "source": "github",
+    "subfolder": "servers/jobs"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=cleanscrape/google-jobs-scraper,cleanscrape/career-site-jobs-scraper",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional: \"Bearer <your Apify API token>\". Without it, clients that support OAuth sign you in to Apify.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
