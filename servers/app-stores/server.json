@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.CleanScrape/app-stores",
+  "title": "CleanScrape App Store Data",
+  "description": "App Store and Google Play search, top charts by country and app reviews for AI agents.",
+  "version": "1.0.0",
+  "websiteUrl": "https://github.com/CleanScrape/mcp-servers/tree/main/servers/app-stores",
+  "repository": {
+    "url": "https://github.com/CleanScrape/mcp-servers",
+    "source": "github",
+    "subfolder": "servers/app-stores"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=cleanscrape/app-store-google-play-search-scraper,cleanscrape/app-store-google-play-top-charts,cleanscrape/app-store-reviews-scraper",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional: \"Bearer <your Apify API token>\". Without it, clients that support OAuth sign you in to Apify.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
