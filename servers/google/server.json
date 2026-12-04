@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.CleanScrape/google",
+  "title": "CleanScrape Google Data",
+  "description": "Google Trends, Trending Now, News, Shopping, Flights and Hotels data for AI agents.",
+  "version": "1.0.0",
+  "websiteUrl": "https://github.com/CleanScrape/mcp-servers/tree/main/servers/google",
+  "repository": {
+    "url": "https://github.com/CleanScrape/mcp-servers",
+    "source": "github",
+    "subfolder": "servers/google"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=cleanscrape/google-trends-scraper,cleanscrape/google-trends-trending-now,cleanscrape/google-news-scraper,cleanscrape/google-shopping-scraper,cleanscrape/google-flights-scraper,cleanscrape/google-hotels-scraper",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional: \"Bearer <your Apify API token>\". Without it, clients that support OAuth sign you in to Apify.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
