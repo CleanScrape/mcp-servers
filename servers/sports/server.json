@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.CleanScrape/sports",
+  "title": "CleanScrape Tennis and Sports Data",
+  "description": "Tennis results, match stats, ATP and WTA rankings, betting odds, ESPN scores and injuries.",
+  "version": "1.0.0",
+  "websiteUrl": "https://github.com/CleanScrape/mcp-servers/tree/main/servers/sports",
+  "repository": {
+    "url": "https://github.com/CleanScrape/mcp-servers",
+    "source": "github",
+    "subfolder": "servers/sports"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=cleanscrape/tennis-match-data,cleanscrape/tennis-rankings-scraper,cleanscrape/tennisexplorer-scraper,cleanscrape/espn-sports-scores-injury-reports",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional: \"Bearer <your Apify API token>\". Without it, clients that support OAuth sign you in to Apify.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
