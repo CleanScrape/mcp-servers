@@ -7,11 +7,11 @@ Remote MCP servers that give AI agents (Claude, ChatGPT, Cursor, VS Code, n8n an
 | [CleanScrape Review Data](servers/reviews) | App Store, Google Play, Steam, Shopify, AliExpress and Chrome Web Store reviews. | 5 |
 | [CleanScrape App Store Data](servers/app-stores) | App Store and Google Play search, top charts by country and app reviews. | 3 |
 | [CleanScrape Google Data](servers/google) | Google Trends, Trending Now, News, Shopping, Flights and Hotels data. | 6 |
-| [CleanScrape Job Data](servers/jobs) | Job listings from Google Jobs and company career sites like Workday, Greenhouse and Lever. | 2 |
+| [CleanScrape Job Data](servers/jobs) | Jobs from Google Jobs, French job boards and company career sites like Workday and Greenhouse. | 3 |
 | [CleanScrape SEO Tools](servers/seo) | Google People Also Ask with AI Overviews, Google Trends and bulk Lighthouse audits. | 3 |
 | [CleanScrape Tennis and Sports Data](servers/sports) | Tennis results, match stats, ATP and WTA rankings, betting odds, ESPN scores and injuries. | 4 |
 | [CleanScrape Media Tools](servers/media) | Transcribe audio and video, OCR images and PDFs, extract video frames and download files. | 5 |
-| [CleanScrape Social Media Data](servers/social) | Public Threads, Pinterest, Telegram, Bilibili, Likee and Kick data. | 7 |
+| [CleanScrape Social Media Data](servers/social) | Public Threads, Pinterest, Telegram, Bilibili, Likee, Kick and Twitch data. | 8 |
 | [CleanScrape E-commerce Data](servers/ecommerce) | Google Shopping prices, TikTok Shop products, Whatnot listings and sellers, product reviews. | 6 |
 | [CleanScrape Events Data](servers/events) | Luma events by city, trade show exhibitor lists and official economic release dates. | 3 |
 
