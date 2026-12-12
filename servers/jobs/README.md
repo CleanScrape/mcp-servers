@@ -1,13 +1,13 @@
 # CleanScrape Job Data
 
-Job listings from Google Jobs and company career sites like Workday, Greenhouse and Lever. A remote MCP server: Apify's hosted MCP server loaded with 2 CleanScrape Actors as tools. No install.
+Jobs from Google Jobs, French job boards and company career sites like Workday and Greenhouse. A remote MCP server: Apify's hosted MCP server loaded with 3 CleanScrape Actors as tools. No install.
 
 ## Connect
 
 Server URL (Streamable HTTP):
 
 ```
-https://mcp.apify.com/?tools=cleanscrape/google-jobs-scraper,cleanscrape/career-site-jobs-scraper
+https://mcp.apify.com/?tools=cleanscrape/google-jobs-scraper,cleanscrape/career-site-jobs-scraper,cleanscrape/france-jobs-scraper
 ```
 
 - **Claude, ChatGPT, Cursor, VS Code and other clients with OAuth:** add the URL as a remote MCP server and sign in to Apify when asked.
@@ -16,7 +16,7 @@ https://mcp.apify.com/?tools=cleanscrape/google-jobs-scraper,cleanscrape/career-
 Claude Code:
 
 ```
-claude mcp add --transport http cleanscrape-jobs "https://mcp.apify.com/?tools=cleanscrape/google-jobs-scraper,cleanscrape/career-site-jobs-scraper"
+claude mcp add --transport http cleanscrape-jobs "https://mcp.apify.com/?tools=cleanscrape/google-jobs-scraper,cleanscrape/career-site-jobs-scraper,cleanscrape/france-jobs-scraper"
 ```
 
 JSON config (Cursor, Claude Desktop and others):
@@ -25,7 +25,7 @@ JSON config (Cursor, Claude Desktop and others):
 {
   "mcpServers": {
     "cleanscrape-jobs": {
-      "url": "https://mcp.apify.com/?tools=cleanscrape/google-jobs-scraper,cleanscrape/career-site-jobs-scraper"
+      "url": "https://mcp.apify.com/?tools=cleanscrape/google-jobs-scraper,cleanscrape/career-site-jobs-scraper,cleanscrape/france-jobs-scraper"
     }
   }
 }
@@ -37,11 +37,13 @@ JSON config (Cursor, Claude Desktop and others):
 | --- | --- | --- |
 | [Google Jobs Scraper for Job Search and Job Listings API](https://apify.com/cleanscrape/google-jobs-scraper) | `cleanscrape/google-jobs-scraper` | Scrape Google Jobs in 36 supported countries for job search and job postings: titles, companies, locations, available salary figures, descriptions, highlights and direct apply links. |
 | [Career Site Job Listings from Workday, Greenhouse and Lever](https://apify.com/cleanscrape/career-site-jobs-scraper) | `cleanscrape/career-site-jobs-scraper` | Career site job listings straight from company career pages on Workday, Greenhouse, Lever, Ashby, Workable, Recruitee, Personio and Teamtailor. |
+| [France Jobs Scraper for HelloWork and France Travail](https://apify.com/cleanscrape/france-jobs-scraper) | `cleanscrape/france-jobs-scraper` | France jobs scraper for HelloWork and France Travail (Pôle emploi): offres d'emploi by keyword and place with company, contract (CDI, CDD, intérim, alternance), salary, skills, full description and dates. |
 
 ## Try asking
 
 - Find data engineer jobs in Berlin posted this week, with salary where shown.
 - List every open role on the Greenhouse career site of a company I give you.
+- Find permanent (CDI) accountant jobs in Lyon from the last 7 days on HelloWork and France Travail, with salaries.
 
 ## Cost
 

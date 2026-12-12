@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.CleanScrape/jobs",
   "title": "CleanScrape Job Data",
-  "description": "Job listings from Google Jobs and company career sites like Workday, Greenhouse and Lever.",
-  "version": "1.0.0",
+  "description": "Jobs from Google Jobs, French job boards and company career sites like Workday and Greenhouse.",
+  "version": "1.1.0",
   "websiteUrl": "https://github.com/CleanScrape/mcp-servers/tree/main/servers/jobs",
   "repository": {
     "url": "https://github.com/CleanScrape/mcp-servers",
@@ -13,7 +13,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://mcp.apify.com/?tools=cleanscrape/google-jobs-scraper,cleanscrape/career-site-jobs-scraper",
+      "url": "https://mcp.apify.com/?tools=cleanscrape/google-jobs-scraper,cleanscrape/career-site-jobs-scraper,cleanscrape/france-jobs-scraper",
       "headers": [
         {
           "name": "Authorization",
