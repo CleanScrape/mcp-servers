@@ -1,13 +1,13 @@
 # CleanScrape Social Media Data
 
-Public Threads, Pinterest, Telegram, Bilibili, Likee and Kick data. A remote MCP server: Apify's hosted MCP server loaded with 7 CleanScrape Actors as tools. No install.
+Public Threads, Pinterest, Telegram, Bilibili, Likee, Kick and Twitch data. A remote MCP server: Apify's hosted MCP server loaded with 8 CleanScrape Actors as tools. No install.
 
 ## Connect
 
 Server URL (Streamable HTTP):
 
 ```
-https://mcp.apify.com/?tools=cleanscrape/threads-scraper,cleanscrape/pinterest-scraper,cleanscrape/telegram-channel-search-scraper,cleanscrape/telegram-channel-messages-scraper,cleanscrape/bilibili-scraper,cleanscrape/likee-scraper,cleanscrape/kick-sponsor-tracker
+https://mcp.apify.com/?tools=cleanscrape/threads-scraper,cleanscrape/pinterest-scraper,cleanscrape/telegram-channel-search-scraper,cleanscrape/telegram-channel-messages-scraper,cleanscrape/bilibili-scraper,cleanscrape/likee-scraper,cleanscrape/kick-sponsor-tracker,cleanscrape/twitch-clips-scraper
 ```
 
 - **Claude, ChatGPT, Cursor, VS Code and other clients with OAuth:** add the URL as a remote MCP server and sign in to Apify when asked.
@@ -16,7 +16,7 @@ https://mcp.apify.com/?tools=cleanscrape/threads-scraper,cleanscrape/pinterest-s
 Claude Code:
 
 ```
-claude mcp add --transport http cleanscrape-social "https://mcp.apify.com/?tools=cleanscrape/threads-scraper,cleanscrape/pinterest-scraper,cleanscrape/telegram-channel-search-scraper,cleanscrape/telegram-channel-messages-scraper,cleanscrape/bilibili-scraper,cleanscrape/likee-scraper,cleanscrape/kick-sponsor-tracker"
+claude mcp add --transport http cleanscrape-social "https://mcp.apify.com/?tools=cleanscrape/threads-scraper,cleanscrape/pinterest-scraper,cleanscrape/telegram-channel-search-scraper,cleanscrape/telegram-channel-messages-scraper,cleanscrape/bilibili-scraper,cleanscrape/likee-scraper,cleanscrape/kick-sponsor-tracker,cleanscrape/twitch-clips-scraper"
 ```
 
 JSON config (Cursor, Claude Desktop and others):
@@ -25,7 +25,7 @@ JSON config (Cursor, Claude Desktop and others):
 {
   "mcpServers": {
     "cleanscrape-social": {
-      "url": "https://mcp.apify.com/?tools=cleanscrape/threads-scraper,cleanscrape/pinterest-scraper,cleanscrape/telegram-channel-search-scraper,cleanscrape/telegram-channel-messages-scraper,cleanscrape/bilibili-scraper,cleanscrape/likee-scraper,cleanscrape/kick-sponsor-tracker"
+      "url": "https://mcp.apify.com/?tools=cleanscrape/threads-scraper,cleanscrape/pinterest-scraper,cleanscrape/telegram-channel-search-scraper,cleanscrape/telegram-channel-messages-scraper,cleanscrape/bilibili-scraper,cleanscrape/likee-scraper,cleanscrape/kick-sponsor-tracker,cleanscrape/twitch-clips-scraper"
     }
   }
 }
@@ -42,12 +42,14 @@ JSON config (Cursor, Claude Desktop and others):
 | [Bilibili Scraper for Videos, Comments, Danmaku, Creators](https://apify.com/cleanscrape/bilibili-scraper) | `cleanscrape/bilibili-scraper` | Scrape Bilibili videos (B站) with views, likes, coins, favorites and tags, plus danmaku (弹幕) with their time in the video, top comments and replies, and UP主 creator profiles. |
 | [Likee Scraper API](https://apify.com/cleanscrape/likee-scraper) | `cleanscrape/likee-scraper` | Export Likee posts or read the comments behind the counts. |
 | [Kick Sponsor Tracker for Streamers, Brands and Promo Codes](https://apify.com/cleanscrape/kick-sponsor-tracker) | `cleanscrape/kick-sponsor-tracker` | Find which brands Kick streamers promote: casinos, skin sites, game stores and more, from !commands in live titles, the last month of broadcasts, channel links and promo codes. |
+| [Twitch Clips Scraper with MP4 Download Links](https://apify.com/cleanscrape/twitch-clips-scraper) | `cleanscrape/twitch-clips-scraper` | Twitch clips scraper: the top clips of any channel or category (day, week, month, all time) or clips by link, with views, duration, date, game, clipper, the source VOD moment and signed MP4 download links. |
 
 ## Try asking
 
 - Find public Telegram channels about AI startups and their subscriber counts.
 - Collect the last 100 Threads posts of an account with likes and replies.
 - Which brands do the top Kick streamers promote?
+- Get the most viewed Twitch clips of a channel this week with MP4 download links.
 
 ## Cost
 
