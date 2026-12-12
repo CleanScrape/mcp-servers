@@ -1,6 +1,11 @@
 name: Publish to MCP Registry
 on:
   workflow_dispatch:
+    inputs:
+      servers:
+        description: 'Server folders to publish, separated by spaces (empty = all). A version that is already published fails, so list only the servers whose version you raised.'
+        required: false
+        default: ''
 jobs:
   publish:
     runs-on: ubuntu-latest
@@ -34,7 +39,9 @@ jobs:
       - name: Publish every server
         run: |
           set -euo pipefail
-          for d in servers/*/; do
+          only="${{ github.event.inputs.servers }}"
+          if [ -n "$only" ]; then dirs=""; for s in $only; do dirs="$dirs servers/$s/"; done; else dirs="$(ls -d servers/*/)"; fi
+          for d in $dirs; do
             echo "== $d"
             (cd "$d" && ../../mcp-publisher publish)
           done
